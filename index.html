@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brayan Rondon | Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <span class="logo">BR<span class="dot">.</span></span>
+            <div class="nav-right">
+                <ul id="nav-menu">
+                    <li><a href="#welcome-section">Inicio</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar Tema">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="welcome-section">
+            <div class="hero-content reveal">
+                <span class="badge">Disponible 2026</span>
+                <h1>Full Stack <span class="text-gradient">Architect</span></h1>
+                <p>Ingeniería de software de alto rendimiento y experiencias visuales inmersivas diseñadas para escalar al siguiente nivel.</p>
+                <div class="btn-group">
+                    <a href="#projects" class="btn-primary">Ver Proyectos</a>
+                    <a href="#contacto" class="btn-secondary">Descargar CV</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding">
+            <div class="section-header reveal">
+                <h2>Habilidades Core</h2>
+                <p>Tecnologías dominadas para el desarrollo escalable de grado empresarial y alta disponibilidad.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <i class="fas fa-layer-group skill-icon"></i>
+                    <h3>Frontend Engineering</h3>
+                    <div class="skills-wrapper">
+                        <span class="skill-pill">React</span>
+                        <span class="skill-pill">Next.js</span>
+                        <span class="skill-pill">TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-database skill-icon"></i>
+                    <h3>Backend & Cloud</h3>
+                    <div class="skills-wrapper">
+                        <span class="skill-pill">Node.js</span>
+                        <span class="skill-pill">PostgreSQL</span>
+                        <span class="skill-pill">AWS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding">
+            <div class="section-header reveal">
+                <h2>Proyectos Destacados</h2>
+                <p>Explora mi trabajo a través de una interfaz Bento con iluminación dinámica y seguimiento de luz.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item large reveal" style="grid-area: main;">
+                    <div class="bento-content">
+                        <div class="tags"><span>SaaS</span><span>AI</span></div>
+                        <h3>SaaS Dashboard Pro</h3>
+                        <p>Analítica en tiempo real y gestión masiva de datos.</p>
+                    </div>
+                </div>
+                <div class="bento-item reveal" style="grid-area: side1;">
+                    <div class="bento-content"><h3>Neural Task</h3></div>
+                </div>
+                <div class="bento-item reveal" style="grid-area: side2;">
+                    <div class="bento-content"><h3>Crypto Wallet</h3></div>
+                </div>
+                <div class="bento-item wide reveal" style="grid-area: bottom;">
+                    <div class="bento-content"><h3>Enterprise CMS</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-padding reveal">
+            <div class="contact-container">
+                <div class="section-header">
+                    <h2>¿Iniciamos un proyecto?</h2>
+                    <p>Envíame un mensaje para discutir colaboraciones o servicios de consultoría técnica.</p>
+                </div>
+                <div class="contact-card">
+                    <form class="contact-form">
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Nombre</label>
+                                <input type="text" placeholder="Ej. Juan Pérez" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="juan@empresa.com" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Mensaje</label>
+                            <textarea placeholder="Cuéntame sobre tu proyecto..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-btn">Enviar Mensaje Directo</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Brayan Rondon.  Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
